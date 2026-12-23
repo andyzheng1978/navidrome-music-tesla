@@ -154,5 +154,6 @@ test('the delivered single-file HTML embeds the helper verbatim and wires it to 
   assert.match(html, /const deviceMedia = typeof MusicMediaSession !== 'undefined'/);
   assert.match(html, /if \(deviceMedia\) deviceMedia\.track\(it\);/);
   assert.match(html, /if \(deviceMedia\) deviceMedia\.clear\(\);/);
+  assert.doesNotMatch(html, /getArtwork:\s*it\s*=>\s*coverOf/);
   assert.doesNotMatch(html, /<script[^>]+\bsrc=/i);
 });

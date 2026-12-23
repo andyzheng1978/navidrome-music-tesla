@@ -1079,7 +1079,6 @@ const deviceMedia = typeof MusicMediaSession !== 'undefined'
       navigator,
       MediaMetadata: typeof MediaMetadata !== 'undefined' ? MediaMetadata : undefined,
       getItem: cur,
-      getArtwork: it => coverOf(it, 512),
       actions: {
         play: () => P.play(),
         pause: () => P.pause(),
